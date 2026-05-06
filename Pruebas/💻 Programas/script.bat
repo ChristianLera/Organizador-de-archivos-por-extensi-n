@@ -1,3 +1,3 @@
 Archivo de prueba: script.bat
-Creado: 2026-04-11 09:32:28.095447
+Creado: 2026-05-06 10:56:07.101579
 Contenido de prueba para simular archivo real

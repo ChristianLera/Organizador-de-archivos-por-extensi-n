@@ -1,3 +1,3 @@
 Archivo de prueba: reproductor.app
-Creado: 2026-04-11 09:32:27.986064
+Creado: 2026-05-06 10:56:07.101579
 Contenido de prueba para simular archivo real
